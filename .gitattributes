@@ -1,2 +1,11 @@
 /mvnw text eol=lf
 *.cmd text eol=crlf
+
+# Forçar Docker como linguagem reconhecida
+Dockerfile linguist-language=Docker
+
+# Ignorar arquivos de build
+target/ linguist-vendored
+
+# Ignorar jars
+*.jar linguist-vendored
